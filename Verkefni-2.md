@@ -14,8 +14,8 @@
    - Breyttu kóðanum í *Count Up Timer* þannig að hann noti ekki ```for``` lykkjuna.
 
 1. [Stýripinni (e. joystick)](../Kodi/styripinni.ino), sjá efst í skjalinu hvernig á að tengja stýripinnan við Arduino
-   - Hvaða gildi gefur stýripinninn þegar ýtt er lengst til vinstri?
-   - Hvaða gildi gefur stýripinninn þegar ekki er ýtt á hann?
+   - Hvaða gildi gefur stýripinninn þegar ýtt er lengst til vinstri? X: 1023 | Y: 509 | Takki: 1
+   - Hvaða gildi gefur stýripinninn þegar ekki er ýtt á hann? X: 510 | Y: 509 | Takki:1
    
 1. [LCD1602 (gæti þurft að lóða)](https://www.arduino.cc/en/Tutorial/HelloWorld)
    - Afhverju er R/W tengt í GND?
