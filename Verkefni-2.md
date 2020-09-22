@@ -9,7 +9,7 @@
 - Sjá [Námsmat og skil](#Námsmat-og-skil) hér neðar á síðunni
 
 1. [7-Segment Displays: Count Up Timer og Rolling Dice (sl. Temperature display)](http://www.circuitbasics.com/arduino-7-segment-display-tutorial/)
-   - Hvort er þitt 7-Segment Display *common anode* eða *common cathode* og hver er munurinn á þessu tvennu?
+   - Hvort er þitt 7-Segment Display *common anode* eða *common cathode* og hver er munurinn á þessu tvennu? common anode - Munurinn á þeim er eins og nafnið gefur til kynna, er að sameiginlegur common cathode hefur öll cathodes 7-liða tenging beint saman og sameiginleg common anode hefur öll anode 7-liða tengir saman og er lýst þannig.
    - 7-Segment Display samanstendur af 8 LED, hvers vegna þarf bara eitt viðnám (en ekki átta)?
    - Breyttu kóðanum í *Count Up Timer* þannig að hann noti ekki ```for``` lykkjuna.
 
